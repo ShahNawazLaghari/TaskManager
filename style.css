@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto';
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    padding: 10px;
+}
+
+.task-manager {
+    width: 100%;
+    max-width: 640px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+.task-manager h2 {
+    color: #08086e;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 40px;
+}
+
+.task-manager .fa-list-check {
+    padding-left: 20px;
+    font-size: 55px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline-style: none;
+    background: transparent;
+    padding: 10px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#add {
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    background: #01b8ec;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#add:hover {
+    background: #090a7a;
+    color: #fff;
+}
+
+
+#task-list li {
+    list-style: none;
+    font-size: 18px;
+    font-weight: 500;
+    user-select: none;
+    padding: 14px 5px 15px 50px;
+    cursor: pointer;
+    position: relative;
+    max-width: 500px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: justify;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 11px;
+    left: 12px;
+}
+
+ul li.checked {
+    text-decoration: line-through;
+    color: #666;
+}
+
+ul li.checked::before {
+    background-image: url(images/checked.svg);
+}
+
+ul li span {
+    position: absolute;
+    right: -66;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 28px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+
+ul li span:hover {
+    background: #edeef0;
+}
